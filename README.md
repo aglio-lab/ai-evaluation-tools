@@ -232,6 +232,7 @@ Testing and monitoring for **voice agents** and multi-turn conversational system
 | [DeepEval conversational metrics](https://deepeval.com/docs/metrics-conversational-geval) | 🟢 Open source | DeepEval's conversational metrics evaluate multi-turn conversations at the turn and conversation level (role adherence, knowledge retention, conversation completeness) and include user simulation. |
 | [Bland AI Testing](https://www.bland.ai)                                                  | 🔒 Commercial  | Bland AI includes built-in test suites for phone-call agents on the Bland platform.                                                                                                                  |
 | [MultiChallenge](https://github.com/ScaleAI/MultiChallenge)                               | 🟢 Open source | MultiChallenge, from Scale AI, benchmarks realistic multi-turn conversation ability of frontier LLMs.                                                                                                |
+| [keptproof](https://github.com/amirttl-star/Keptproofmh) | 🟢 Open source | keptproof is an open-source public-alpha toolkit for evaluating mental health AI applications through paired risk and non-crisis conversations, human-reviewed evidence and cross-release comparisons; its synthetic examples are not clinically validated. |
 
 ## LLM Red Teaming and Security Testing
 
