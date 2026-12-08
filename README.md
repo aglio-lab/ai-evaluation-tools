@@ -479,6 +479,7 @@ Evaluation toolkits and benchmarks for **vision-language and multimodal models**
 | [Video-MME](https://github.com/MME-Benchmarks/Video-MME)    | 🟢 Open source | Video-MME is a comprehensive benchmark for video analysis by multimodal LLMs (CVPR 2025).                                         |
 | [ChartQA](https://github.com/vis-nlp/ChartQA)               | 🟢 Open source | ChartQA tests question answering about charts requiring visual and logical reasoning.                                             |
 | [OmniDocBench](https://github.com/opendatalab/OmniDocBench) | 🟢 Open source | OmniDocBench is a comprehensive document-parsing evaluation benchmark (CVPR 2025).                                                |
+| [DocAI Bench](https://docaibench.app/) | 🔒 Commercial | DocAI Bench evaluates document-extraction endpoints against versioned reference datasets through hosted REST and MCP interfaces. |
 
 ## Audio and Generative Media Evaluation
 
