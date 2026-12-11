@@ -232,6 +232,7 @@ Testing and monitoring for **voice agents** and multi-turn conversational system
 | [DeepEval conversational metrics](https://deepeval.com/docs/metrics-conversational-geval) | 🟢 Open source | DeepEval's conversational metrics evaluate multi-turn conversations at the turn and conversation level (role adherence, knowledge retention, conversation completeness) and include user simulation. |
 | [Bland AI Testing](https://www.bland.ai)                                                  | 🔒 Commercial  | Bland AI includes built-in test suites for phone-call agents on the Bland platform.                                                                                                                  |
 | [MultiChallenge](https://github.com/ScaleAI/MultiChallenge)                               | 🟢 Open source | MultiChallenge, from Scale AI, benchmarks realistic multi-turn conversation ability of frontier LLMs.                                                                                                |
+| [Noveum](https://noveum.ai)                                                               | 🔵 Open core   | Noveum is an AI agent reliability platform that tests voice and chat agents with simulated personas by phone or LiveKit, scores runs with 112 published scorers, and has an open-source tracing SDK. |
 
 ## LLM Red Teaming and Security Testing
 
