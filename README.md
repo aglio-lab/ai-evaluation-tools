@@ -403,6 +403,7 @@ Fixed benchmark suites for **AI agents**: web navigation, computer use, tool cal
 | [PaperBench](https://github.com/openai/preparedness)                       | 🟢 Open source | PaperBench, from OpenAI, evaluates agents on replicating state-of-the-art AI research papers.                                                                                         |
 | [MiniWoB++](https://github.com/Farama-Foundation/miniwob-plusplus)         | 🟢 Open source | MiniWoB++ contains 100+ small web-interaction tasks and remains the classic web-agent testbed.                                                                                        |
 | [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench)                     | 🟢 Open source | ClawBench is an open-source benchmark framework for end-to-end browser-agent tasks on live websites, with isolated runs and replayable five-layer traces. [Paper](https://arxiv.org/abs/2604.08523) |
+| [Workgrade](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/report-2026-12-v1.0/reports/2026-12) | 🟢 Open source | Workgrade tests whether agents follow revised approvals, calculate quantities and complete simulated work orders. The [scoring code](https://github.com/WorkgradeAI/workgrade-benchmarks) and [model results](https://workgrade.org/results/) are public. |
 
 ## Safety and Alignment Benchmarks
 
