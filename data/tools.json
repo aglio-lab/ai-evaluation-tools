@@ -1041,7 +1041,7 @@
       "category": "AI Agent Evaluation",
       "availability": "open-source",
       "primary_url": "https://github.com/srpadmanabhuni/agentest",
-      "description": "agentest is an offline, deterministic runner that returns pass/fail/n-a verdicts for 165 tests (pytest for AI Agents, no LLM judge required) from OpenTelemetry GenAI traces, A2A AgentCards and MCP tool annotations.",
+      "description": "agentest is an offline, deterministic runner that returns pass/fail/n-a verdicts (pytest for AI Agents, no LLM judge required) from OpenTelemetry GenAI traces, A2A AgentCards and MCP tool annotations.",
       "secondary_links": [],
       "status": "active"
     },
