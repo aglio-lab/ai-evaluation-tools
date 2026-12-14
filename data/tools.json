@@ -3,7 +3,7 @@
   "source": "https://github.com/aglio-lab/ai-evaluation-tools",
   "license": "CC0-1.0",
   "last_verified": "2026-07-16",
-  "entry_count": 327,
+  "entry_count": 328,
   "tools": [
     {
       "name": "Confident AI",
@@ -2838,6 +2838,15 @@
       "availability": "open-source",
       "primary_url": "https://arxiv.org/abs/2411.00640",
       "description": "Anthropic's statistical guidance for reporting confidence intervals and significance in LLM evaluations.",
+      "secondary_links": [],
+      "status": "active"
+    },
+    {
+      "name": "Eval Coverage Check",
+      "category": "Benchmark Contamination and Evaluation Reliability",
+      "availability": "open-source",
+      "primary_url": "https://github.com/hermes-labs-ai/eval-coverage-check",
+      "description": "Eval Coverage Check compares evaluation results with a list of planned cases to flag missing, errored, unscored, or duplicate results, and matches two Inspect AI runs by case to find results that changed between correct and incorrect.",
       "secondary_links": [],
       "status": "active"
     },
