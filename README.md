@@ -203,6 +203,7 @@ Managed evaluation services built into the major AI clouds. They evaluate models
 | [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG)                      | 🟢 Open source | FlashRAG is a Python toolkit for reproducing and evaluating RAG research, with 20+ algorithms and 16+ datasets.                                                              |
 | [RAGTruth](https://github.com/ParticleMedia/RAGTruth)                  | 🟢 Open source | RAGTruth is a word-level, hallucination-annotated corpus for training and evaluating trustworthy RAG systems.                                                                |
 | [RGB](https://github.com/chen700564/RGB)                               | 🟢 Open source | RGB benchmarks RAG robustness across noise, negative rejection, information integration, and counterfactuals.                                                                |
+| [Memora Checks](https://github.com/danielfullsite/memora-checks) | 🟢 Open source | Memora Checks is a local SDK and CLI that compares labeled retrieval results across versions to identify regressions. |
 
 ## AI Agent Evaluation
 
