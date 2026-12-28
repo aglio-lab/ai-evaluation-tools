@@ -377,6 +377,7 @@ Benchmarks for **code generation and software engineering**: function synthesis,
 | [SWE-Lancer](https://github.com/openai/SWELancer-Benchmark)                 | 🟢 Open source | SWE-Lancer, from OpenAI, benchmarks 1,400+ real freelance software engineering tasks with a combined task value of $1M USD.                                                                                |
 | [CodeElo](https://codeelo-bench.github.io)                                  | 🟢 Open source | CodeElo benchmarks competition-level code generation with human-comparable Elo ratings from Codeforces.                                                                                                    |
 | [SciCode](https://github.com/scicode-bench/SciCode)                         | 🟢 Open source | SciCode is a research-level benchmark of coding problems drawn from real scientific research workflows.                                                                                                    |
+| [SafeSight Fresh Bug-Fix](https://huggingface.co/spaces/safesightanalytics/safesight-fresh-bugfix-leaderboard) | 🟢 Open source | SafeSight Fresh Bug-Fix is a monthly coding-agent benchmark of recently merged bug fixes, run with the Apache-2.0 safesight-agent harness and graded with held-out tests. |
 
 ## Agent Benchmarks
 
