@@ -537,6 +537,7 @@ Tools and research for detecting **benchmark contamination** (test data leaking 
 | [LiveBench](https://github.com/LiveBench/LiveBench)                | 🟢 Open source | LiveBench limits contamination structurally by releasing new questions monthly.                                                                             |
 | [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench)    | 🟢 Open source | LiveCodeBench tags every problem with a release date so models can be scored only on problems published after their training cutoff.                        |
 | [Adding Error Bars to Evals](https://arxiv.org/abs/2411.00640)     | 🟢 Open source | Anthropic's statistical guidance for reporting confidence intervals and significance in LLM evaluations.                                                    |
+| [Skill Pair Ledger](https://github.com/gamail767yo-a11y/skill-pair-ledger) | 🟢 Open source | Skill Pair Ledger is a local Python CLI that audits planned cases, explicit baseline and candidate roles, and repeats in saved skill-creator benchmark reports without rerunning agents. |
 
 ## Synthetic Data and Test Set Generation
 
